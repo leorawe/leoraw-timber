@@ -2,7 +2,7 @@
  * Theme Name: leoraw Timber
  * Description: Starter Theme to use with Timber
  * Author: Leora Wenger
- * Version: 2.0.3
+ * Version: 2.0.4
 */
 
 html {
@@ -1914,6 +1914,7 @@ h2.site-branding-text {
   font-size: 2rem;
   font-weight: bold;
   padding: 5px 15px;
+  margin-top: 0;
 }
 
 .leoraw-box-text {
